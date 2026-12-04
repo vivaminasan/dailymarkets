@@ -1,7 +1,7 @@
 {
   "site": "ZYQ / MARKETS",
   "session_date": "2026-12-03",
-  "generated_at_utc": "2026-12-03 21:40 UTC",
+  "generated_at_utc": "2026-12-04 11:09 UTC",
   "source": "Yahoo Finance chart data (unofficial; delayed data may apply)",
   "items": [
     {
@@ -80,8 +80,8 @@
       "key": "RUT",
       "name": "Russell 2000",
       "symbol": "^RUT",
-      "value": 2778.6965,
-      "change_pct": -0.0915,
+      "value": 2778.7,
+      "change_pct": -0.0913,
       "history": [
         2701.8701,
         2714.3101,
@@ -94,7 +94,7 @@
         2751.26,
         2766.0601,
         2781.24,
-        2778.6965
+        2778.7
       ],
       "unit": "",
       "kind": "index",
@@ -128,8 +128,8 @@
       "key": "GOLD",
       "name": "Gold futures",
       "symbol": "GC=F",
-      "value": 3763.5,
-      "change_pct": 2.2829,
+      "value": 3770.8999,
+      "change_pct": 2.484,
       "history": [
         3864.2,
         3741.8999,
@@ -142,7 +142,7 @@
         3665.8,
         3627.7,
         3679.5,
-        3763.5
+        3770.8999
       ],
       "unit": "USD/oz",
       "kind": "commodity",
@@ -152,8 +152,8 @@
       "key": "DXY",
       "name": "US Dollar Index",
       "symbol": "DX-Y.NYB",
-      "value": 105.041,
-      "change_pct": 0.1917,
+      "value": 105.04,
+      "change_pct": 0.1908,
       "history": [
         103.49,
         103.86,
@@ -166,7 +166,7 @@
         104.39,
         104.72,
         104.84,
-        105.041
+        105.04
       ],
       "unit": "",
       "kind": "index",
@@ -177,7 +177,7 @@
       "name": "US 10Y Treasury yield",
       "symbol": "^TNX",
       "value": 5.076,
-      "change_pct": -0.0,
+      "change_pct": 0.0,
       "history": [
         5.103,
         5.066,
