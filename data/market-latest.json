@@ -1,17 +1,16 @@
 {
   "site": "ZYQ / MARKETS",
-  "session_date": "2026-12-11",
-  "generated_at_utc": "2026-12-12 11:54 UTC",
+  "session_date": "2026-12-14",
+  "generated_at_utc": "2026-12-15 16:08 UTC",
   "source": "Yahoo Finance chart data (unofficial; delayed data may apply)",
   "items": [
     {
       "key": "SPX",
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "value": 7066.1699,
-      "change_pct": 0.2782,
+      "value": 6984.5801,
+      "change_pct": -1.1547,
       "history": [
-        7182.7798,
         7297.4902,
         7344.73,
         7404.2002,
@@ -22,7 +21,8 @@
         7257.0801,
         7258.0698,
         7046.5698,
-        7066.1699
+        7066.1699,
+        6984.5801
       ],
       "unit": "",
       "kind": "index",
@@ -32,10 +32,9 @@
       "key": "NASDAQ",
       "name": "NASDAQ Composite",
       "symbol": "^IXIC",
-      "value": 23587.9609,
-      "change_pct": 1.0869,
+      "value": 23308.75,
+      "change_pct": -1.1837,
       "history": [
-        23585.8008,
         24129.5,
         24479.2109,
         24800.0508,
@@ -46,7 +45,8 @@
         24026.1094,
         24063.3809,
         23334.3398,
-        23587.9609
+        23587.9609,
+        23308.75
       ],
       "unit": "",
       "kind": "index",
@@ -56,10 +56,9 @@
       "key": "DOW",
       "name": "Dow Jones",
       "symbol": "^DJI",
-      "value": 48993.8789,
-      "change_pct": -0.3148,
+      "value": 48499.5508,
+      "change_pct": -1.009,
       "history": [
-        50182.9492,
         50774.9414,
         50823.7305,
         50935.3281,
@@ -70,7 +69,8 @@
         50738.8008,
         50735.1719,
         49148.5898,
-        48993.8789
+        48993.8789,
+        48499.5508
       ],
       "unit": "",
       "kind": "index",
@@ -80,10 +80,9 @@
       "key": "RUT",
       "name": "Russell 2000",
       "symbol": "^RUT",
-      "value": 2646.1599,
-      "change_pct": -0.259,
+      "value": 2620.5801,
+      "change_pct": -0.9667,
       "history": [
-        2704.0601,
         2750.3,
         2751.26,
         2766.0601,
@@ -94,7 +93,8 @@
         2716.49,
         2734.8601,
         2653.03,
-        2646.1599
+        2646.1599,
+        2620.5801
       ],
       "unit": "",
       "kind": "index",
@@ -104,10 +104,9 @@
       "key": "VIX",
       "name": "CBOE VIX",
       "symbol": "^VIX",
-      "value": 23.25,
-      "change_pct": -11.361,
+      "value": 24.61,
+      "change_pct": 5.8495,
       "history": [
-        26.8,
         23.81,
         21.96,
         19.26,
@@ -118,7 +117,8 @@
         21.83,
         20.73,
         26.23,
-        23.25
+        23.25,
+        24.61
       ],
       "unit": "",
       "kind": "index",
@@ -128,10 +128,9 @@
       "key": "GOLD",
       "name": "Gold futures",
       "symbol": "GC=F",
-      "value": 3743.7,
-      "change_pct": -0.0561,
+      "value": 3689.6001,
+      "change_pct": -1.4451,
       "history": [
-        3535.8,
         3639.6001,
         3665.8,
         3627.7,
@@ -142,7 +141,8 @@
         3797.1001,
         3801.8,
         3745.8,
-        3743.7
+        3743.7,
+        3689.6001
       ],
       "unit": "USD/oz",
       "kind": "commodity",
@@ -152,10 +152,9 @@
       "key": "DXY",
       "name": "US Dollar Index",
       "symbol": "DX-Y.NYB",
-      "value": 105.51,
-      "change_pct": -0.1514,
+      "value": 105.92,
+      "change_pct": 0.3886,
       "history": [
-        103.67,
         104.01,
         104.39,
         104.72,
@@ -166,7 +165,8 @@
         104.74,
         104.65,
         105.67,
-        105.51
+        105.51,
+        105.92
       ],
       "unit": "",
       "kind": "index",
@@ -176,10 +176,9 @@
       "key": "US10Y",
       "name": "US 10Y Treasury yield",
       "symbol": "^TNX",
-      "value": 4.883,
-      "change_pct": -0.9333,
+      "value": 4.859,
+      "change_pct": -0.4915,
       "history": [
-        4.848,
         4.936,
         4.923,
         5.054,
@@ -190,7 +189,8 @@
         5.004,
         4.937,
         4.929,
-        4.883
+        4.883,
+        4.859
       ],
       "unit": "%",
       "kind": "yield",
