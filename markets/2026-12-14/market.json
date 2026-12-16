@@ -1,7 +1,7 @@
 {
   "site": "ZYQ / MARKETS",
   "session_date": "2026-12-14",
-  "generated_at_utc": "2026-12-15 16:08 UTC",
+  "generated_at_utc": "2026-12-16 09:55 UTC",
   "source": "Yahoo Finance chart data (unofficial; delayed data may apply)",
   "items": [
     {
@@ -128,10 +128,9 @@
       "key": "GOLD",
       "name": "Gold futures",
       "symbol": "GC=F",
-      "value": 3689.6001,
-      "change_pct": -1.4451,
+      "value": 3738.1001,
+      "change_pct": 1.3145,
       "history": [
-        3639.6001,
         3665.8,
         3627.7,
         3679.5,
@@ -142,7 +141,8 @@
         3801.8,
         3745.8,
         3743.7,
-        3689.6001
+        3689.6001,
+        3738.1001
       ],
       "unit": "USD/oz",
       "kind": "commodity",
