@@ -1,17 +1,16 @@
 {
   "site": "ZYQ / MARKETS",
-  "session_date": "2026-12-23",
-  "generated_at_utc": "2026-12-24 02:50 UTC",
+  "session_date": "2026-12-24",
+  "generated_at_utc": "2026-12-25 02:41 UTC",
   "source": "Yahoo Finance chart data (unofficial; delayed data may apply)",
   "items": [
     {
       "key": "SPX",
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "value": 7378.4399,
-      "change_pct": 0.8249,
+      "value": 7430.9302,
+      "change_pct": 0.7114,
       "history": [
-        7257.0801,
         7258.0698,
         7046.5698,
         7066.1699,
@@ -22,7 +21,8 @@
         7301.3301,
         7349.1602,
         7318.0698,
-        7378.4399
+        7378.4399,
+        7430.9302
       ],
       "unit": "",
       "kind": "index",
@@ -32,10 +32,9 @@
       "key": "NASDAQ",
       "name": "NASDAQ Composite",
       "symbol": "^IXIC",
-      "value": 25028.9629,
-      "change_pct": 1.1435,
+      "value": 25187.1504,
+      "change_pct": 0.632,
       "history": [
-        24026.1094,
         24063.3809,
         23334.3398,
         23587.9609,
@@ -46,7 +45,8 @@
         24888.1797,
         25017.2793,
         24745.9805,
-        25028.9629
+        25028.9609,
+        25187.1504
       ],
       "unit": "",
       "kind": "index",
@@ -56,10 +56,9 @@
       "key": "DOW",
       "name": "Dow Jones",
       "symbol": "^DJI",
-      "value": 50106.4609,
-      "change_pct": 0.6533,
+      "value": 50539.1484,
+      "change_pct": 0.8635,
       "history": [
-        50738.8008,
         50735.1719,
         49148.5898,
         48993.8789,
@@ -70,7 +69,8 @@
         49574.6289,
         49799.8281,
         49781.2305,
-        50106.4609
+        50106.4609,
+        50539.1484
       ],
       "unit": "",
       "kind": "index",
@@ -80,10 +80,9 @@
       "key": "RUT",
       "name": "Russell 2000",
       "symbol": "^RUT",
-      "value": 2688.7798,
-      "change_pct": 0.4449,
+      "value": 2701.3967,
+      "change_pct": 0.4692,
       "history": [
-        2716.49,
         2734.8601,
         2653.03,
         2646.1599,
@@ -94,7 +93,8 @@
         2687.1699,
         2695.6599,
         2676.8701,
-        2688.7798
+        2688.78,
+        2701.3967
       ],
       "unit": "",
       "kind": "index",
@@ -104,10 +104,9 @@
       "key": "VIX",
       "name": "CBOE VIX",
       "symbol": "^VIX",
-      "value": 15.68,
-      "change_pct": -9.6254,
+      "value": 14.82,
+      "change_pct": -5.4847,
       "history": [
-        21.83,
         20.73,
         26.23,
         23.25,
@@ -118,7 +117,8 @@
         17.39,
         17.0,
         17.35,
-        15.68
+        15.68,
+        14.82
       ],
       "unit": "",
       "kind": "index",
@@ -128,8 +128,8 @@
       "key": "GOLD",
       "name": "Gold futures",
       "symbol": "GC=F",
-      "value": 3639.5,
-      "change_pct": 0.5776,
+      "value": 3646.7,
+      "change_pct": 0.7765,
       "history": [
         3801.8,
         3745.8,
@@ -142,7 +142,7 @@
         3635.8999,
         3607.3,
         3618.6001,
-        3639.5
+        3646.7
       ],
       "unit": "USD/oz",
       "kind": "commodity",
@@ -152,8 +152,8 @@
       "key": "DXY",
       "name": "US Dollar Index",
       "symbol": "DX-Y.NYB",
-      "value": 106.215,
-      "change_pct": -0.1457,
+      "value": 106.064,
+      "change_pct": -0.2877,
       "history": [
         104.65,
         105.67,
@@ -166,7 +166,7 @@
         106.16,
         106.11,
         106.37,
-        106.215
+        106.064
       ],
       "unit": "",
       "kind": "index",
@@ -177,9 +177,8 @@
       "name": "US 10Y Treasury yield",
       "symbol": "^TNX",
       "value": 5.028,
-      "change_pct": 0.3392,
+      "change_pct": 0.0,
       "history": [
-        5.004,
         4.937,
         4.929,
         4.883,
@@ -190,6 +189,7 @@
         4.979,
         5.01,
         5.011,
+        5.028,
         5.028
       ],
       "unit": "%",
