@@ -1,7 +1,7 @@
 {
   "site": "ZYQ / MARKETS",
   "session_date": "2026-12-24",
-  "generated_at_utc": "2026-12-25 02:41 UTC",
+  "generated_at_utc": "2026-12-26 02:29 UTC",
   "source": "Yahoo Finance chart data (unofficial; delayed data may apply)",
   "items": [
     {
@@ -80,8 +80,8 @@
       "key": "RUT",
       "name": "Russell 2000",
       "symbol": "^RUT",
-      "value": 2701.3967,
-      "change_pct": 0.4692,
+      "value": 2701.3999,
+      "change_pct": 0.4694,
       "history": [
         2734.8601,
         2653.03,
@@ -94,7 +94,7 @@
         2695.6599,
         2676.8701,
         2688.78,
-        2701.3967
+        2701.3999
       ],
       "unit": "",
       "kind": "index",
@@ -152,8 +152,8 @@
       "key": "DXY",
       "name": "US Dollar Index",
       "symbol": "DX-Y.NYB",
-      "value": 106.064,
-      "change_pct": -0.2877,
+      "value": 106.06,
+      "change_pct": -0.2914,
       "history": [
         104.65,
         105.67,
@@ -166,7 +166,7 @@
         106.16,
         106.11,
         106.37,
-        106.064
+        106.06
       ],
       "unit": "",
       "kind": "index",
