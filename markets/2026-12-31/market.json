@@ -1,7 +1,7 @@
 {
   "site": "ZYQ / MARKETS",
   "session_date": "2026-12-31",
-  "generated_at_utc": "2027-01-01 02:59 UTC",
+  "generated_at_utc": "2027-01-02 02:48 UTC",
   "source": "Yahoo Finance chart data (unofficial; delayed data may apply)",
   "items": [
     {
@@ -32,8 +32,8 @@
       "key": "NASDAQ",
       "name": "NASDAQ Composite",
       "symbol": "^IXIC",
-      "value": 24493.168,
-      "change_pct": -0.957,
+      "value": 24493.1699,
+      "change_pct": -0.9569,
       "history": [
         23106.4297,
         23448.5,
@@ -46,7 +46,7 @@
         25090.6309,
         24936.3301,
         24729.8203,
-        24493.168
+        24493.1699
       ],
       "unit": "",
       "kind": "index",
@@ -80,8 +80,8 @@
       "key": "RUT",
       "name": "Russell 2000",
       "symbol": "^RUT",
-      "value": 2621.4421,
-      "change_pct": -0.8974,
+      "value": 2621.4399,
+      "change_pct": -0.8975,
       "history": [
         2585.55,
         2606.77,
@@ -94,7 +94,7 @@
         2692.1899,
         2686.3301,
         2645.1799,
-        2621.4421
+        2621.4399
       ],
       "unit": "",
       "kind": "index",
@@ -128,8 +128,8 @@
       "key": "GOLD",
       "name": "Gold futures",
       "symbol": "GC=F",
-      "value": 3588.8999,
-      "change_pct": 1.565,
+      "value": 3596.7,
+      "change_pct": 1.7857,
       "history": [
         3738.1001,
         3638.8,
@@ -142,7 +142,7 @@
         3603.1001,
         3564.2,
         3533.6001,
-        3588.8999
+        3596.7
       ],
       "unit": "USD/oz",
       "kind": "commodity",
@@ -152,8 +152,8 @@
       "key": "DXY",
       "name": "US Dollar Index",
       "symbol": "DX-Y.NYB",
-      "value": 107.447,
-      "change_pct": 0.4178,
+      "value": 107.44,
+      "change_pct": 0.4112,
       "history": [
         105.72,
         106.62,
@@ -166,7 +166,7 @@
         106.4,
         106.81,
         107.0,
-        107.447
+        107.44
       ],
       "unit": "",
       "kind": "index",
